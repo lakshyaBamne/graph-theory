@@ -1,0 +1,7 @@
+*.exe
+*.x
+*.o
+*.logs
+
+__pycache__/
+temp/
